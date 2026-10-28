@@ -1,0 +1,7 @@
+plan of action for this page 
+
+
+use next js as frontend and make the ui and integrate the models and make simple projects by converging both things 
+
+like height weight ka jo project hai isko leke ek bana do mast sa using next and this isse aap integrate bhi kar paege aur seekhegne bhi 
+

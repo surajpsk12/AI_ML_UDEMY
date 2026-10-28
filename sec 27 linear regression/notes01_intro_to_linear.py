@@ -69,7 +69,25 @@ Overfitting ka matlab hai ki humare model ne training data ke sath itna fit ho g
 
 Underfitting ka matlab hai ki humare model ne training data ke sath itna fit nahi ho gaya hai ki wo testing data ke sath match nahi kar raha hai . iska matlab hai ki humare model ne training data ke patterns ko bhi learn nahi kiya hai aur fir wo testing data ke sath match nahi kar raha hai . iska solution hai ki humare model ko complex kare taki wo testing data ke sath match kare . isme hai ki train hi thk se nai hua , overfitting me to train thk se hua tha but test me sahi perform kiya , but underfitting me train hi thk se nai hua tha , to test me bhi sahi perform nai kiya .
 
+iska matlab hai ki humare model ko train karne ke liye hume training data ka use karna chahiye aur fir usse testing data ke sath evaluate karna chahiye taki humare model ka performance real world data ke sath match kare . aur fir humare model ko tune karna chahiye taki humare model ka performance aur better ho jaye . aur fir humare model ko deploy karna chahiye taki humare model ke predictions real world data ke sath match kare . aur fir humare model ko monitor karna chahiye taki humare model ka performance real world data ke sath match kare . aur fir humare model ko maintain karna chahiye taki humare model ka performance real world data ke sath match kare .
 
+
+
+Coorelation of two variable
+ iska matlab hai ki do variables ke beech koi relationship ho . isse hme pata chlata hai ki do variables ke beech me kitna relationship hai aur fir hum usse use karke model ko train karte hai taki humare model ke predictions aur actual data ke beech me difference kam se kam ho jaye .
+ types of correlation :
+1. Positive correlation : iska matlab hai ki jab ek variable ka value increase hota hai to dusre variable ka value bhi increase hota hai . iska matlab hai ki do variables ke beech me positive relationship hai . iska matlab hai ki do variables ke beech me direct relationship hai .
+2. Negative correlation : iska matlab hai ki jab ek variable ka value increase hota hai to dusre variable ka value decrease hota hai . iska matlab hai ki do variables ke beech me negative relationship hai . iska matlab hai ki do variables ke beech me inverse relationship hai .
+3. No correlation : iska matlab hai ki do variables ke beech me koi relationship nahi hai . iska matlab hai ki do variables ke beech me koi direct ya inverse relationship nahi hai .
+ code = df.corr() 
+
+
+ train test split ka matlab hai ki humare data ko do parts me divide karte hai , ek part training ke liye aur dusra part testing ke liye . fir hum training data ko use karke model ko train karte hai aur fir testing data ko use karke model ka performance evaluate karte hai . iska matlab hai ki humare model ka performance real world data ke sath match kare .
+ from sklearn.model_selection import train_test_split
+X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=42)
+ test_size ka matlab hai ki humare data ka kitna part testing ke liye use hoga . iska matlab hai ki humare data ka kitna part training ke liye use hoga . random_state ka matlab hai ki humare data ko randomly divide karne ke liye ek seed value define karte hai taki humare data ko same way me divide kar sake .
+ like test size = 0.25 ka matlab hai ki humare data ka 25% part testing ke liye use hoga aur 75% part training ke liye use hoga . random_state = 42 ka matlab hai ki humare data ko randomly divide karne ke liye ek seed value define karte hai taki humare data ko same way me divide kar sake .
+  x , y dono array hai jo ki humare model ke liye important hai . x ka matlab hai ki humare model ke independent variables hai aur y ka matlab hai ki humare model ke dependent variable hai . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
 
 
 '''
