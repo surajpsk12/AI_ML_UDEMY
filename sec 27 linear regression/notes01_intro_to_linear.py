@@ -90,4 +90,21 @@ X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=4
   x , y dono array hai jo ki humare model ke liye important hai . x ka matlab hai ki humare model ke independent variables hai aur y ka matlab hai ki humare model ke dependent variable hai . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
 
 
+
+mutliple linear regression ka matlab hai ki humare model ke multiple independent variables hai aur ek dependent variable hai . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
+
+- isme ek ke jagah 2 variable rehte hia like house price prediction me humare model ke independent variables hai jaise ki house ka size , location , number of rooms , age of the house etc. aur dependent variable hai jaise ki house ka price . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare . in single one we just neede wight to predict height and height for weight , but in multiple linear regression we need multiple weights to predict price of house . like 4 independent variables , so we need 4 weights to predict price of house . and fir humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
+
+
+ex : place : mumbai , number of rooms : 3, price = 139485
+ex 2 : place : delhi , number of rooms : 2, price = 100000
+ex 3 : place : bangalore , number of rooms : 4, price = 200000
+
+now if we want to predict any price of room in india then we need two vairable place and no of rooms , to precit the price . 
+so this is called multiple linear regression , because we have multiple independent variables to predict the dependent variable . and fir humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
+
+
+
+
+
 '''
