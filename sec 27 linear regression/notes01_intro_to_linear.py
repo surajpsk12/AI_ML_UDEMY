@@ -104,6 +104,11 @@ now if we want to predict any price of room in india then we need two vairable p
 so this is called multiple linear regression , because we have multiple independent variables to predict the dependent variable . and fir humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
 
 
+Polynomial regression ka matlab hai ki humare model ke independent variable aur dependent variable ke beech me non-linear relationship hai . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
+iska formula hai ki y = b0 + b1*x + b2*x^2 + b3*x^3 + ... + bn*x^n , jaha n ka matlab hai ki humare model ke independent variable ka degree . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare . 
+real life example : house price prediction me humare model ke independent variable hai jaise ki house ka size , location , number of rooms , age of the house etc. aur dependent variable hai jaise ki house ka price . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare . aur fir humare model ke independent variable aur dependent variable ke beech me non-linear relationship hai . iska matlab hai ki humare model ke predictions aur actual data ke beech me difference ko minimize karte hai taki humare model ka performance real world data ke sath match kare .
+
+
 
 
 
